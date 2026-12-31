@@ -1,0 +1,86 @@
+---
+import site from "../site.json";
+
+type Item = { kind: string; url: string; title: string; desc: string; tags: string[]; pick?: boolean; icon?: string };
+const groups = site.groups as { name: string; items: Item[] }[];
+const items = groups.flatMap((g) => g.items);
+for (const it of items) if (!/^https?:\/\//i.test(it.url)) throw new Error(`链接只能是 http 或 https：${it.url}`);
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const tags = [...new Set(items.flatMap((i) => i.tags ?? []))];
+const withIcon = items.filter((i) => i.icon);
+const faces = withIcon.slice(0, [24, 12, 6].find((n) => withIcon.length >= n) ?? 0);
+const date = site.updated_at ? new Date(site.updated_at * 1000).toLocaleDateString("zh-CN", { timeZone: "Asia/Shanghai", year: "numeric", month: "long", day: "numeric" }) : "";
+const handle = (i: Item) => { const u = new URL(i.url); return i.kind === "web" ? u.host.replace(/^www\./, "") : "@" + u.pathname.replace(/\//g, ""); };
+const initial = (i: Item) => (i.title.match(/[\p{L}\p{N}]/u)?.[0] ?? "?").toUpperCase();
+const page = Astro.site ? new URL(base, Astro.site).href : "";
+---
+<!doctype html>
+<html lang="zh-CN" data-skin={site.theme}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{site.title}</title>
+<meta name="description" content={site.desc}>
+<meta property="og:type" content="website">
+<meta property="og:title" content={site.title}>
+<meta property="og:description" content={site.desc}>
+{page && <Fragment><link rel="canonical" href={page}><meta property="og:url" content={page}><meta property="og:image" content={page + "cover.png"}><meta name="twitter:card" content="summary_large_image"></Fragment>}
+<link rel="icon" type="image/svg+xml" href={base + "static/logo.svg"}>
+<link rel="stylesheet" href={base + "static/font.css"}>
+<link rel="stylesheet" href={base + "static/public.css"}>
+</head>
+<body class="site">
+<a class="skip" href="#list">跳到列表</a>
+<section class="cover">
+<div class="say"><h1>{site.title}</h1>{site.desc && <p>{site.desc}</p>}<p class="by">{site.owner && `${site.owner} 编，`}收录 {items.length} 条{date && `，${date}更新`}</p></div>
+{faces.length > 0 && <div class={"faces f" + faces.length} aria-hidden="true">{faces.map((i) => <img src={base + "icons/" + i.icon} alt="" width="120" height="120">)}</div>}
+</section>
+<nav class="toc" aria-label="目录">{groups.map((g, n) => <a href={"#g" + n}>{g.name}<b>{g.items.length}</b></a>)}</nav>
+<main id="list" data-layout="read">
+<div class="bar">
+<input id="q" type="search" placeholder="搜名字、账号或介绍" aria-label="搜索" autocomplete="off">
+<div class="views" role="group" aria-label="版式"><button type="button" data-view="read" aria-pressed="true">图文</button><button type="button" data-view="dense" aria-pressed="false">名录</button><button type="button" data-view="wall" aria-pressed="false">头像墙</button></div>
+{tags.length > 0 && <div class="tags" role="group" aria-label="按标签筛选">{tags.map((t) => <button type="button" aria-pressed="false" data-tag={t}>{t}</button>)}</div>}
+</div>
+{groups.map((g, n) => <section id={"g" + n} class="group"><h2>{g.name}</h2><ul class="cards">{g.items.map((i) => (
+<li class:list={{ pick: i.pick }} data-tags={`|${(i.tags ?? []).join("|")}|`}><a href={i.url} target="_blank" rel="noopener">
+<span class={"ico " + i.kind}>{i.icon ? <img src={base + "icons/" + i.icon} alt="" width="96" height="96" loading="lazy"> : initial(i)}</span>
+<span class="txt"><strong>{i.title}</strong><small>{handle(i)}{i.pick && <em>编辑推荐</em>}</small>{i.desc && <span class="d">{i.desc}</span>}</span>
+</a></li>))}</ul></section>)}
+<p id="none" class="empty" hidden>没有匹配的内容，换个词试试。</p>
+</main>
+<footer class="foot"><span>{site.title}</span><span><a href="https://nav.wooddata.cn/">用缪斯导航做一个同款</a><a href="https://github.com/woodti/navmuse-astro">源码</a></span></footer>
+<script>
+const q = document.querySelector<HTMLInputElement>("#q")!, list = document.querySelector<HTMLElement>("#list")!, none = document.querySelector<HTMLElement>("#none")!;
+const chips = [...document.querySelectorAll<HTMLElement>("[data-tag]")], views = [...document.querySelectorAll<HTMLElement>("[data-view]")];
+const cards = [...document.querySelectorAll<HTMLElement>(".cards li")].map((el) => ({ el, tags: el.dataset.tags!, text: (el.textContent! + el.dataset.tags).toLowerCase() }));
+let tag = "";
+function filter() {
+  const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+  let shown = 0;
+  for (const c of cards) {
+    const ok = (!tag || c.tags.includes(`|${tag}|`)) && words.every((w) => c.text.includes(w));
+    c.el.hidden = !ok;
+    if (ok) shown++;
+  }
+  for (const g of document.querySelectorAll<HTMLElement>(".group")) g.hidden = !g.querySelector("li:not([hidden])");
+  none.hidden = shown > 0;
+}
+q.addEventListener("input", filter);
+if (q.value) filter();
+for (const b of chips) b.addEventListener("click", () => {
+  tag = tag === b.dataset.tag ? "" : b.dataset.tag!;
+  chips.forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.tag === tag)));
+  filter();
+});
+function layout(v: string | null) {
+  if (!views.some((b) => b.dataset.view === v)) return;
+  list.dataset.layout = v!;
+  views.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
+}
+try { layout(localStorage.getItem("layout")); } catch {}
+for (const b of views) b.addEventListener("click", () => { layout(b.dataset.view!); try { localStorage.setItem("layout", b.dataset.view!); } catch {} });
+</script>
+</body>
+</html>

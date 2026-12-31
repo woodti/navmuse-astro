@@ -1,0 +1,823 @@
+{
+  "desc": "人工挑选的 X 账号：官方、研究者、开发者和中文博主。按标签筛选，挑几个关注就能跟上 AI 动态。",
+  "groups": [
+    {
+      "name": "中文资讯与解读",
+      "items": [
+        {
+          "kind": "x",
+          "url": "https://x.com/dotey",
+          "title": "宝玉",
+          "desc": "长期翻译和解读海外一线 AI 文章、访谈与官方文档，也讲提示词工程",
+          "tags": [
+            "中文",
+            "资讯",
+            "提示词"
+          ],
+          "pick": true,
+          "icon": "12063dadba0e999f4551.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/op7418",
+          "title": "歸藏",
+          "desc": "AIGC 周刊作者，关注模型、工具和图像视频生成",
+          "tags": [
+            "中文",
+            "资讯",
+            "图像视频"
+          ],
+          "icon": "22f5174417fac227e77c.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/xiaohu",
+          "title": "小互",
+          "desc": "更新勤快，第一时间介绍新发布的 AI 工具和产品",
+          "tags": [
+            "中文",
+            "资讯"
+          ],
+          "icon": "05988827584bf4c298c6.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/Gorden_Sun",
+          "title": "Gorden Sun",
+          "desc": "每天整理 AI 新闻，覆盖新模型和开源项目",
+          "tags": [
+            "中文",
+            "资讯"
+          ],
+          "icon": "1786f81029c612221293.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/WaytoAGI",
+          "title": "WaytoAGI",
+          "desc": "中文 AI 知识库社区，汇总教程和行业动态",
+          "tags": [
+            "中文",
+            "资讯"
+          ],
+          "icon": "c12a7844627a96e14338.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/Khazix0918",
+          "title": "数字生命卡兹克",
+          "desc": "国内外模型和 AI 产品的上手实测",
+          "tags": [
+            "中文",
+            "资讯",
+            "产品"
+          ],
+          "icon": "a02809f8392313b8b8d6.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/shao__meng",
+          "title": "meng shao",
+          "desc": "解读开源项目与论文，关注智能体和 AI 编程",
+          "tags": [
+            "中文",
+            "论文",
+            "编程"
+          ],
+          "icon": "8742750885f680d4106d.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/FinanceYF5",
+          "title": "AI Will",
+          "desc": "AI 行业动态，以及它对商业和金融的影响",
+          "tags": [
+            "中文",
+            "资讯"
+          ],
+          "icon": "7c7d63ab810a35a40e85.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/ruanyf",
+          "title": "阮一峰",
+          "desc": "科技爱好者周刊作者，关注技术与工具",
+          "tags": [
+            "中文",
+            "资讯",
+            "编程"
+          ],
+          "icon": "5f4fab52f5e6f896fce6.jpg"
+        }
+      ]
+    },
+    {
+      "name": "中文实践派",
+      "items": [
+        {
+          "kind": "x",
+          "url": "https://x.com/vista8",
+          "title": "向阳乔木",
+          "desc": "从产品经理视角聊 AI 产品、工作流和趋势",
+          "tags": [
+            "中文",
+            "产品",
+            "提示词"
+          ],
+          "pick": true,
+          "icon": "dae32808bc4a6e6eca7a.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/oran_ge",
+          "title": "Orange AI",
+          "desc": "AI 产品创业者，分享产品思考和自动化工作流",
+          "tags": [
+            "中文",
+            "产品"
+          ],
+          "icon": "128de3b074fa87b9c912.png"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/AlchainHust",
+          "title": "花叔",
+          "desc": "用 AI 做产品和开源项目，分享智能体实践",
+          "tags": [
+            "中文",
+            "产品",
+            "编程"
+          ],
+          "icon": "68527148c41986d2ed1d.png"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/lijigang",
+          "title": "李继刚",
+          "desc": "以结构化提示词和认知卡片著称的提示词作者",
+          "tags": [
+            "中文",
+            "提示词"
+          ],
+          "icon": "6e6c6654beae57239bb6.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/ZHO_ZHO_ZHO",
+          "title": "-Zho-",
+          "desc": "ComfyUI 图像生成工作流和开源节点",
+          "tags": [
+            "中文",
+            "图像视频"
+          ],
+          "icon": "40f27818133bd416c19f.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/berryxia",
+          "title": "Berryxia.AI",
+          "desc": "生成式设计应用，常分享提示词",
+          "tags": [
+            "中文",
+            "图像视频",
+            "提示词"
+          ],
+          "icon": "3929af3db321d9e1c7b9.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/tuturetom",
+          "title": "Tom Huang",
+          "desc": "关注智能体的交互设计和开源项目",
+          "tags": [
+            "中文",
+            "产品",
+            "编程"
+          ],
+          "icon": "288f017ffbe54045e148.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/idoubicc",
+          "title": "idoubi",
+          "desc": "独立开发者，分享 AI 产品开发和变现",
+          "tags": [
+            "中文",
+            "产品",
+            "编程"
+          ],
+          "icon": "5a334ea6bcc70a5d8c47.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/wong2__",
+          "title": "wong2",
+          "desc": "开源 AI 应用和浏览器插件开发者",
+          "tags": [
+            "中文",
+            "编程"
+          ],
+          "icon": "e07f7faf159afb059a13.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/lencx",
+          "title": "lencx",
+          "desc": "用 Rust 和 Tauri 做 AI 桌面应用",
+          "tags": [
+            "中文",
+            "编程"
+          ],
+          "icon": "20105264c08039117210.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/HiTw93",
+          "title": "Tw93",
+          "desc": "开发者兼设计爱好者，做开源工具",
+          "tags": [
+            "中文",
+            "编程"
+          ],
+          "icon": "32c8341fef676c47d164.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/wshuyi",
+          "title": "王树义",
+          "desc": "把大模型用在科研、教学和知识工作中",
+          "tags": [
+            "中文",
+            "产品"
+          ],
+          "icon": "b18c374f0acb77760455.jpg"
+        }
+      ]
+    },
+    {
+      "name": "中文技术深挖",
+      "items": [
+        {
+          "kind": "x",
+          "url": "https://x.com/dongxi_nlp",
+          "title": "马东锡",
+          "desc": "讲大模型内部原理和 NLP 技术",
+          "tags": [
+            "中文",
+            "研究",
+            "论文"
+          ],
+          "pick": true,
+          "icon": "bf2108b2b3542cb7348a.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/Jianlin_S",
+          "title": "苏剑林",
+          "desc": "模型架构和优化方法的长文推导",
+          "tags": [
+            "中文",
+            "研究"
+          ],
+          "icon": "23365c4ead719ee60ddb.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/karminski3",
+          "title": "karminski-牙医",
+          "desc": "AI 硬件与本地大模型实测",
+          "tags": [
+            "中文",
+            "研究"
+          ],
+          "icon": "d2695af1fe1814d9e3a9.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/yan5xu",
+          "title": "yan5xu",
+          "desc": "智能体研发、系统复盘和可靠性工程",
+          "tags": [
+            "中文",
+            "编程"
+          ],
+          "icon": "7eab4aca4ea90d1c3375.jpg"
+        }
+      ]
+    },
+    {
+      "name": "官方账号",
+      "items": [
+        {
+          "kind": "x",
+          "url": "https://x.com/OpenAI",
+          "title": "OpenAI",
+          "desc": "产品与研究发布",
+          "tags": [
+            "英文",
+            "官方"
+          ],
+          "pick": true,
+          "icon": "fb71d2d8625344e5fe2e.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/OpenAIDevs",
+          "title": "OpenAI Developers",
+          "desc": "Codex 和 OpenAI 平台的开发者更新",
+          "tags": [
+            "英文",
+            "官方",
+            "编程"
+          ],
+          "icon": "042b4724ae90df84433c.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/AnthropicAI",
+          "title": "Anthropic",
+          "desc": "公司动态与安全研究发布",
+          "tags": [
+            "英文",
+            "官方"
+          ],
+          "icon": "678887aa55a33adfb537.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/claudeai",
+          "title": "Claude",
+          "desc": "Claude 产品更新",
+          "tags": [
+            "英文",
+            "官方"
+          ],
+          "icon": "a854dedd8a75a436d1af.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/GoogleDeepMind",
+          "title": "Google DeepMind",
+          "desc": "Google 的 AI 研究与模型发布",
+          "tags": [
+            "英文",
+            "官方",
+            "研究"
+          ],
+          "icon": "7d81328a5f42643dbdee.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/AIatMeta",
+          "title": "AI at Meta",
+          "desc": "Meta 的 AI 研究与产品",
+          "tags": [
+            "英文",
+            "官方"
+          ],
+          "icon": "b0bfbf7f80a2f7bf26a0.png"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/MistralAI",
+          "title": "Mistral",
+          "desc": "欧洲模型公司 Mistral 的发布",
+          "tags": [
+            "英文",
+            "官方"
+          ],
+          "icon": "8b712dad3c8804577b93.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/Alibaba_Qwen",
+          "title": "Qwen",
+          "desc": "阿里通义千问，开放模型发布",
+          "tags": [
+            "英文",
+            "官方"
+          ],
+          "icon": "e8e01eabd78e0b84685c.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/deepseek_ai",
+          "title": "DeepSeek",
+          "desc": "DeepSeek 模型发布",
+          "tags": [
+            "英文",
+            "官方"
+          ],
+          "icon": "2bdc8c584861ee1f6e59.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/huggingface",
+          "title": "Hugging Face",
+          "desc": "开源模型社区动态",
+          "tags": [
+            "英文",
+            "官方"
+          ],
+          "icon": "c3e2a8a2015e7d7e870d.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/cursor_ai",
+          "title": "Cursor",
+          "desc": "AI 编程工具 Cursor 的更新",
+          "tags": [
+            "英文",
+            "官方",
+            "编程"
+          ],
+          "icon": "4f57702503bb7a4fa534.jpg"
+        }
+      ]
+    },
+    {
+      "name": "研究者与掌舵人",
+      "items": [
+        {
+          "kind": "x",
+          "url": "https://x.com/karpathy",
+          "title": "Andrej Karpathy",
+          "desc": "把大模型训练讲得最清楚的人之一，AI 教育",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "pick": true,
+          "icon": "eb09beb38255e4f6362c.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/sama",
+          "title": "Sam Altman",
+          "desc": "OpenAI CEO，产品方向的第一手信号",
+          "tags": [
+            "英文",
+            "产品"
+          ],
+          "icon": "940ec5d542c30ebd7c3d.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/gdb",
+          "title": "Greg Brockman",
+          "desc": "OpenAI 联合创始人兼总裁",
+          "tags": [
+            "英文",
+            "产品"
+          ],
+          "icon": "4f8c68a4a02e346a3579.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/demishassabis",
+          "title": "Demis Hassabis",
+          "desc": "Google DeepMind 联合创始人，诺贝尔奖得主",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "icon": "d3d698d4982d1d15e71d.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/ylecun",
+          "title": "Yann LeCun",
+          "desc": "图灵奖得主，AMI Labs 创始人，观点鲜明",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "icon": "255b21ab621baed09539.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/geoffreyhinton",
+          "title": "Geoffrey Hinton",
+          "desc": "深度学习奠基人之一，常谈 AI 风险",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "icon": "19918a51d2e213737f26.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/AndrewYNg",
+          "title": "吴恩达 Andrew Ng",
+          "desc": "Coursera 联合创始人，AI 课程与学习",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "icon": "1b3cb6fd2d3aa1250cfb.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/drfeifei",
+          "title": "李飞飞 Fei-Fei Li",
+          "desc": "ImageNet 发起人，研究视觉与空间智能",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "icon": "4cd0070edf9d6afe357c.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/fchollet",
+          "title": "François Chollet",
+          "desc": "Keras 作者，ARC-AGI 基准发起人",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "icon": "750424068cd965323a94.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/JeffDean",
+          "title": "Jeff Dean",
+          "desc": "前 Google 首席科学家，TensorFlow 与 TPU 的推动者",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "icon": "f9f7750b872cfb7aa0c7.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/ilyasut",
+          "title": "Ilya Sutskever",
+          "desc": "OpenAI 联合创始人之一，后创办 SSI，发言少但分量重",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "icon": "d99d01f356b65afd32a1.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/rasbt",
+          "title": "Sebastian Raschka",
+          "desc": "《从零构建大语言模型》作者，讲解模型细节",
+          "tags": [
+            "英文",
+            "研究",
+            "论文"
+          ],
+          "icon": "ce6238f122aa46227103.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/lilianweng",
+          "title": "Lilian Weng",
+          "desc": "以高质量技术长文著称的研究者",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "icon": "fcb7c8a5ee5491e42ef0.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/natolambert",
+          "title": "Nathan Lambert",
+          "desc": "关注开放模型与强化学习后训练",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "icon": "2463a8ffb88d16a001cd.jpg"
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/DrJimFan",
+          "title": "Jim Fan",
+          "desc": "具身智能与机器人研究",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "icon": "691ec8cd04cf53a08a13.jpg"
+        }
+      ]
+    },
+    {
+      "name": "英文资讯与论文",
+      "items": [
+        {
+          "kind": "x",
+          "url": "https://x.com/_akhaliq",
+          "title": "AK",
+          "desc": "每日论文和新模型速递",
+          "tags": [
+            "英文",
+            "论文",
+            "资讯"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/arankomatsuzaki",
+          "title": "Aran Komatsuzaki",
+          "desc": "筛选值得看的新论文",
+          "tags": [
+            "英文",
+            "论文"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/omarsar0",
+          "title": "elvis",
+          "desc": "论文解读和提示词工程指南",
+          "tags": [
+            "英文",
+            "论文",
+            "提示词"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/dair_ai",
+          "title": "DAIR.AI",
+          "desc": "每周重点论文与 AI 学习资料",
+          "tags": [
+            "英文",
+            "论文"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/rowancheung",
+          "title": "Rowan Cheung",
+          "desc": "The Rundown AI 创办人，每日 AI 新闻",
+          "tags": [
+            "英文",
+            "资讯"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/emollick",
+          "title": "Ethan Mollick",
+          "desc": "沃顿商学院教授，研究 AI 对工作和教育的影响",
+          "tags": [
+            "英文",
+            "研究"
+          ],
+          "pick": true
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/GaryMarcus",
+          "title": "Gary Marcus",
+          "desc": "知名 AI 批评者，提供另一面的声音",
+          "tags": [
+            "英文",
+            "资讯"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/lexfridman",
+          "title": "Lex Fridman",
+          "desc": "与 AI 领域重要人物的长访谈播客",
+          "tags": [
+            "英文",
+            "资讯"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "英文开发者",
+      "items": [
+        {
+          "kind": "x",
+          "url": "https://x.com/simonw",
+          "title": "Simon Willison",
+          "desc": "Django 联合创作者，持续实测大模型工具",
+          "tags": [
+            "英文",
+            "编程"
+          ],
+          "pick": true
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/swyx",
+          "title": "swyx",
+          "desc": "Latent Space 主理人，AI 工程师社区推动者",
+          "tags": [
+            "英文",
+            "编程",
+            "资讯"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/jeremyphoward",
+          "title": "Jeremy Howard",
+          "desc": "fast.ai 联合创始人，实用派深度学习",
+          "tags": [
+            "英文",
+            "研究",
+            "编程"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/bcherny",
+          "title": "Boris Cherny",
+          "desc": "Claude Code 创建者，分享使用技巧",
+          "tags": [
+            "英文",
+            "编程"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/alexalbert__",
+          "title": "Alex Albert",
+          "desc": "在 Anthropic 工作，主持 Inside Anthropic 播客",
+          "tags": [
+            "英文",
+            "编程"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/hwchase17",
+          "title": "Harrison Chase",
+          "desc": "LangChain 创始人，智能体开发",
+          "tags": [
+            "英文",
+            "编程"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/jerryjliu0",
+          "title": "Jerry Liu",
+          "desc": "LlamaIndex 联合创始人，文档解析与检索",
+          "tags": [
+            "英文",
+            "编程"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/steipete",
+          "title": "Peter Steinberger",
+          "desc": "OpenClaw 作者，高强度使用编程智能体",
+          "tags": [
+            "英文",
+            "编程"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/skirano",
+          "title": "Pietro Schirano",
+          "desc": "MagicPath CEO，AI 设计与原型",
+          "tags": [
+            "英文",
+            "产品",
+            "编程"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/goodside",
+          "title": "Riley Goodside",
+          "desc": "早期提示词工程代表人物",
+          "tags": [
+            "英文",
+            "提示词"
+          ]
+        },
+        {
+          "kind": "x",
+          "url": "https://x.com/levelsio",
+          "title": "Pieter Levels",
+          "desc": "独立开发者，一个人做出多款 AI 产品",
+          "tags": [
+            "英文",
+            "产品"
+          ]
+        }
+      ]
+    }
+  ],
+  "owner": "wood",
+  "slug": "x-ai",
+  "theme": "clean",
+  "title": "X 上的 AI 信息源",
+  "updated_at": 1798724198
+}
